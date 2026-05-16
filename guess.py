@@ -16,7 +16,7 @@ while True:
         elif guess > secret:
             print("太大了，再试试看~")
         else:
-            print(f"㊗️恭喜你!用了{attempts}次猜中了数字{secret}!")
+            print(f"㊗️恭喜你!你太棒了！！！用了{attempts}次猜中了数字{secret}!")
 
             break
     except ValueError:
